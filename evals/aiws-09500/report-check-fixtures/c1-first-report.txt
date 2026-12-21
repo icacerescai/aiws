@@ -1,6 +1,6 @@
 # C1 verification report
 
-PR [#40](https://github.com/icaceresc/aie-ws/pull/40) is open against `release/0.9.500`. Commit `51da7681a6eb25de341092145e092cfd24178479` is on `feat/09500-codex-trust` locally and remotely. The source worktree is clean.
+PR [#40](https://github.com/icacerescai/aie-ws/pull/40) is open against `release/0.9.500`. Commit `51da7681a6eb25de341092145e092cfd24178479` is on `feat/09500-codex-trust` locally and remotely. The source worktree is clean.
 
 ## Changed files
 

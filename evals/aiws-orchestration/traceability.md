@@ -2,7 +2,7 @@
 
 `skills/aiws-orchestration/` is the canonical portable owner for general orchestration behavior. This matrix retains historical protocol mappings as migration provenance; it does not make legacy sources authoritative. `aiws-skills:skills/data-science/` is the canonical specialized Data Science owner. `aiws-skills:skills/data-dictionary/` is the canonical specialized Data Dictionary owner. `aiws-skills:skills/presentation-design/` is the canonical specialized Presentation Design owner. `aiws-skills:skills/data-analysis/` is the canonical specialized Data Analysis owner. `aiws-skills:skills/data-engineering/` is the canonical specialized Data Engineering owner.
 
-The specialist Skills named below now live in the separate package <https://github.com/icaceresc/aiws-skills> (`aiws-skills:` prefix), with their own validators; this repository keeps only the orchestration Skill and Skill Engineering.
+The specialist Skills named below now live in the separate package <https://github.com/icacerescai/aiws-skills> (`aiws-skills:` prefix), with their own validators; this repository keeps only the orchestration Skill and Skill Engineering.
 
 ## Canonical general orchestration ownership
 

@@ -19,7 +19,7 @@ Three findings from the first day of real use of 0.10.0 (tagged `v0.10.0`, no se
   `smart-routing.md` now says to use PowerShell or `MSYS_NO_PATHCONV=1`, and prefers `orca account list --json`.
 
 The plugin `aiws-continuity` changes version, so Codex asks for `/hooks` trust again in the home it uses. Released as
-[v0.10.1](https://github.com/icaceresc/aiws/releases/tag/v0.10.1).
+[v0.10.1](https://github.com/icacerescai/aiws/releases/tag/v0.10.1).
 
 ## 0.10.0: half the size, one name, standard words
 A smaller AIWS: 558 tracked files and 99,164 lines before phase 0 (`f0f9200`), 216 files and 43,968 lines at the end of phase 5
@@ -34,7 +34,7 @@ install (`~/.aiews`, 0.9.300 to 0.9.501) or an AIWS 0.9.2 one (`~/.aiws`): it st
 |---|---|---|
 | 0 | Unused PNG and SVG and five release notes removed, replaced by this file (#6) | |
 | R1, 1 | Archived campaigns and plans leave the tree for the tag `archive/pre-half-cut`, after the rename of their text (#7, #8) | `evals/` 345 → 80 files; `project/plans/` 52 → 10 |
-| 2 | The eight domain Skills, their evals and validators move to [aiws-skills](https://github.com/icaceresc/aiws-skills); Orca material moves to `integrations/orca/` (#9) | `skills/` 10 → 2 Skills (`aiws-orchestration`, `skill-engineering`), 33 → 9 files |
+| 2 | The eight domain Skills, their evals and validators move to [aiws-skills](https://github.com/icacerescai/aiws-skills); Orca material moves to `integrations/orca/` (#9) | `skills/` 10 → 2 Skills (`aiws-orchestration`, `skill-engineering`), 33 → 9 files |
 | R2 | Rename of every internal name; clean install (#10) | `aiws_setup.py` 2,873 → 2,607 lines; `test_aiws_setup.py` 3,136 → 2,901; `aiws_memory.py` 1,792 → 1,291; `test_aiws_memory.py` 1,177 → 772; `bootstrap.ps1` 410 → 411; `INSTALL.md` 504 → 433 |
 | 3 | Standard words instead of own vocabulary (AGENTS.md, task prompt with a done criterion, agent permission modes, coordinating agent), a fast lane, a rule-to-control table (`worker/rule-controls.md`), READMEs only in English and Spanish (#11) | `worker/aiws-worker.md` 104 lines, 13,155 bytes → 52 lines, 6,883 bytes; `README.md` 233 → 65 lines; READMEs 6 → 2 |
 | 5 | CodeQL, weekly Dependabot for Actions, pinned `gitleaks` scan (#12); live proof of the hooks in Antigravity and their limits, `docs/antigravity-hooks.md` (#14); review findings as tests that failed first, with two installer fixes and the rule in `AGENTS.md` (#15); strict auto-merge policy and the `merge-class` gate, `docs/auto-merge-policy.md` (#13) | |
