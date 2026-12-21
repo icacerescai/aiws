@@ -28,7 +28,7 @@ changes under `~/.aiws/backups/` and never overwrites unknown content.
   `python --version` must work in a new terminal (on Windows the Microsoft Store alias does not count; the python.org
   installer has an "Add to PATH" option). If it is missing, tell the user and point to the official installer.
   On Windows the instruction file can alternatively be installed with `deployment/windows/README.md`.
-- **Git.** The repository is public: `git clone https://github.com/icaceresc/aiws.git` needs no sign-in.
+- **Git.** The repository is public: `git clone https://github.com/icacerescai/aiws.git` needs no sign-in.
 - **At least one supported agent**, installed and signed in (Claude Code, Codex or Antigravity). Signing in is the
   user's step.
 
@@ -38,7 +38,7 @@ changes under `~/.aiws/backups/` and never overwrites unknown content.
 from the checkout, so a stale checkout installs a stale AIWS. Releases are annotated tags `vX.Y.Z` on `main`.
 
 ```text
-git clone https://github.com/icaceresc/aiws.git <folder>        # new machine
+git clone https://github.com/icacerescai/aiws.git <folder>        # new machine
 cd <folder>
 git fetch --tags origin refs/heads/main:refs/remotes/origin/main   # existing clone: start here
 git switch -C main --no-track origin/main
@@ -69,11 +69,11 @@ work from that worktree after the same fetch, or use a separate clone.
 **History rewritten (2026-12-10).** To remove private data before the repository became public, its history was
 rewritten: commit ids and tags changed. A clone made before that date cannot follow (`git fetch --tags` refuses to
 replace the old tags): make a new clone into a new folder and install from it. An installed AIWS does not depend on
-the clone's URL or folder, and Agent Memory keeps its scope `git:github.com/icaceresc/aiws`.
+the clone's URL or folder, and Agent Memory keeps its scope `git:github.com/icacerescai/aiws`.
 
 **Repository rename (2026-12-01).** The repository was `icaceresc/aie-ws`; the old names lead to an archive, not here.
 Agent Memory files memories under the remote, so move them once on that computer with
-`python -B deployment/continuity/aiws-continuity/hooks/aiws_memory.py rescope --from git:github.com/icaceresc/aie-ws --to git:github.com/icaceresc/aiws --reason "repository renamed"`
+`python -B deployment/continuity/aiws-continuity/hooks/aiws_memory.py rescope --from git:github.com/icaceresc/aie-ws --to git:github.com/icacerescai/aiws --reason "repository renamed"`
 (`--dry-run` first shows the count; `rescope --undo <batch>` moves them back).
 
 ### Step 1. Plan, then ask once
@@ -346,7 +346,7 @@ Renamed Skill IDs: `ai-work-system-orchestrator` → `aiws-orchestration`, `mode
 `semantic-data-dictionary` → `data-dictionary`; the earlier candidates `development`, `infrastructure` and
 `cybersecurity` became `aiws-development`, `aiws-infrastructure` and `aiws-cybersecurity`. The domain Skills
 (`aiws-development`, `aiws-infrastructure`, `aiws-cybersecurity`, `data-*`, `presentation-design`) are no longer part
-of AIWS: they live in the optional package [aiws-skills](https://github.com/icaceresc/aiws-skills), which you copy
+of AIWS: they live in the optional package [aiws-skills](https://github.com/icacerescai/aiws-skills), which you copy
 into your agent's skills directory if you want them. A reinstall of AIWS removes them from the `aiws` plugin.
 
 **The rename from AIEWS to AIWS.** Releases 0.9.300 to 0.9.501 spelled the system AIEWS: Skills `aiews-*`, plugins

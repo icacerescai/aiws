@@ -21,14 +21,14 @@ Version 0.10.1. MIT license.
 - **Installer.** Backs up what it changes and has a rollback: `deployment/setup/aiws_setup.py`.
 - **CI.** `python -B tools/check_all.py` runs the repository checks; `.github/workflows/aiws-checks.yml` runs them on every pull request.
 
-The eight domain skills (development, infrastructure, security, data, presentation) are in the separate repository [icaceresc/aiws-skills](https://github.com/icaceresc/aiws-skills).
+The eight domain skills (development, infrastructure, security, data, presentation) are in the separate repository [icaceresc/aiws-skills](https://github.com/icacerescai/aiws-skills).
 
 ## Install and uninstall
 
 Needs Git, Python 3.9+ and one of the three agents, signed in.
 
 ```text
-git clone https://github.com/icaceresc/aiws.git
+git clone https://github.com/icacerescai/aiws.git
 cd aiws
 python -B deployment/setup/aiws_setup.py plan
 python -B tools/retain_previous_plugins.py -- python -B deployment/setup/aiws_setup.py install --orca-bot none
@@ -46,7 +46,7 @@ Maintainer, one Windows PC, one user, 2026-12.
 The raw data is not in this repository.
 
 - **Guard:** 7 denials in 690 session starts (2026-11-28 to 2026-12-07): 4 `environment-exposure`, 2 `sandbox-disable`, 1 `hook-bypass`. Not classified as true or false positives.
-- **Speed test, Codex** (0.10.1; Codex CLI 0.177.4, gpt-6-luna, medium effort): 3 small tasks, 12 runs, all passed. Median 47.9 s with AIWS, 45.2 s without (+6 % time, +16 % tokens). By task: code fix +33 % time, doc edit +21 %, data question −14 % (noisy). Without AIWS was faster in 5 of 6 pairs; sign test p about 0.22, not significant. In the arm without AIWS its plugins and hooks were disabled for that process only, so this measures only them. Detail: [v0.10.1 release](https://github.com/icaceresc/aiws/releases/tag/v0.10.1).
+- **Speed test, Codex** (0.10.1; Codex CLI 0.177.4, gpt-6-luna, medium effort): 3 small tasks, 12 runs, all passed. Median 47.9 s with AIWS, 45.2 s without (+6 % time, +16 % tokens). By task: code fix +33 % time, doc edit +21 %, data question −14 % (noisy). Without AIWS was faster in 5 of 6 pairs; sign test p about 0.22, not significant. In the arm without AIWS its plugins and hooks were disabled for that process only, so this measures only them. Detail: [v0.10.1 release](https://github.com/icacerescai/aiws/releases/tag/v0.10.1).
 - **Hook latency** (synthetic, 15 runs per mode, new Python process): SessionStart 165-185 ms, Stop 210-236 ms, guard 68-72 ms per tool call.
 - **Instruction file:** 52 lines, 6,883 bytes, about 1,700 tokens (bytes / 4, `tools/measure_overhead.py`), on 2026-12-11.
 - **CI:** 1 failing run in 26 finished runs. The failure was correct: 20 broken links.

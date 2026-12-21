@@ -8,13 +8,13 @@ The candidate adds Skill Engineering as a portable methodology, extends Data Ana
 
 ## Evidence and continuity
 
-The complete JP-084 research, original synthetic prompts and responses, protocol, independent reviews and previous plan are preserved as nine byte-verified files in the private [evidence snapshot at 2e1ac48](https://github.com/icaceresc/ai-work-system/tree/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans). The immutable commit is also retained on `evidence/aiws-084-final-evidence`. The original eight detailed evidence files were removed from the product branch only after the remote Git tree and all nine blob IDs matched. Scratch and generated distributions are not durable evidence.
+The complete JP-084 research, original synthetic prompts and responses, protocol, independent reviews and previous plan are preserved as nine byte-verified files in the private [evidence snapshot at 2e1ac48](https://github.com/icacerescai/ai-work-system/tree/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans). The immutable commit is also retained on `evidence/aiws-084-final-evidence`. The original eight detailed evidence files were removed from the product branch only after the remote Git tree and all nine blob IDs matched. Scratch and generated distributions are not durable evidence.
 
-- [Research and coverage](https://github.com/icaceresc/ai-work-system/blob/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans/aiws-084-research.md)
-- [Protocol and observed responses](https://github.com/icaceresc/ai-work-system/blob/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans/aiws-084-evaluation.md)
-- [Independent methodology review](https://github.com/icaceresc/ai-work-system/blob/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans/aiws-084-final-review.md)
-- [DLC and integration review](https://github.com/icaceresc/ai-work-system/blob/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans/aiws-084-dlc-review.md)
-- [DLC audit, isolated tests and runtime discovery reports](https://github.com/icaceresc/ai-work-system/tree/0b30fb63dd04a1cf7314385809c08cd2ed626e45/project/evidence/aiws-084) — four additional reports preserved byte-for-byte and verified against the remote tree.
+- [Research and coverage](https://github.com/icacerescai/ai-work-system/blob/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans/aiws-084-research.md)
+- [Protocol and observed responses](https://github.com/icacerescai/ai-work-system/blob/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans/aiws-084-evaluation.md)
+- [Independent methodology review](https://github.com/icacerescai/ai-work-system/blob/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans/aiws-084-final-review.md)
+- [DLC and integration review](https://github.com/icacerescai/ai-work-system/blob/2e1ac48f789fc2017fec02b8b989f75580aee301/project/plans/aiws-084-dlc-review.md)
+- [DLC audit, isolated tests and runtime discovery reports](https://github.com/icacerescai/ai-work-system/tree/0b30fb63dd04a1cf7314385809c08cd2ed626e45/project/evidence/aiws-084) — four additional reports preserved byte-for-byte and verified against the remote tree.
 
 ## Verification and known limits
 

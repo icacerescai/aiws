@@ -1,6 +1,6 @@
 # AIWS v0.10.1 — first beta findings
 
-Status: **released** as [v0.10.1](https://github.com/icaceresc/aiws/releases/tag/v0.10.1) (tag `v0.10.1`, commit `af9ec71`).
+Status: **released** as [v0.10.1](https://github.com/icacerescai/aiws/releases/tag/v0.10.1) (tag `v0.10.1`, commit `af9ec71`).
 
 What changed and why is in the [CHANGELOG](../CHANGELOG.md#0101-first-beta-findings); 0.10.0 is tagged with no separate
 release, and its [note](RELEASE-0.10.0.md) still applies to anyone coming from 0.9.

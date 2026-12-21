@@ -82,7 +82,7 @@ stopped by name); evidence in `archive/evals-2026-12:evals/aiws-09400/s1-guards/
 - **Canary.** The reserved shell command word `aiws-guard-canary` returns the runtime's deny shape with an
   expected liveness response. Arguments and quoted prose containing the word stay data. A policy denial takes
   precedence when both match. A `canary` event is separate from incident counts and verified reports.
-  [Live probe and results](https://github.com/icaceresc/aiws/blob/archive/evals-2026-12/evals/aiws-09500/guard-canary/README.md).
+  [Live probe and results](https://github.com/icacerescai/aiws/blob/archive/evals-2026-12/evals/aiws-09500/guard-canary/README.md).
 - **Log.** Each denial, exposure or canary is one JSON line in `~/.aiws/guard/events.log` (time, rule, agent, session,
   working folder; never a command, an output or a value), written only when `~/.aiws` already exists.
 - **Failure and off switch.** The guard fails open on its own errors (a bug never blocks every command) and

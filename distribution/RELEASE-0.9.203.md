@@ -16,7 +16,7 @@ Agent Memory, Project Persistence, the setup engine and the Skills are unchanged
 
 ## Install or update
 
-`git clone --branch v0.9.203 https://github.com/icaceresc/ai-work-system.git`, then `python -B deployment/setup/aiws_setup.py plan`, `apply --yes` and `verify`. Start new agent sessions afterwards. Codex: open `/hooks` in each Codex home in use and trust the `aiws-continuity` hooks if it asks again.
+`git clone --branch v0.9.203 https://github.com/icacerescai/ai-work-system.git`, then `python -B deployment/setup/aiws_setup.py plan`, `apply --yes` and `verify`. Start new agent sessions afterwards. Codex: open `/hooks` in each Codex home in use and trust the `aiws-continuity` hooks if it asks again.
 
 The release attaches `ai-work-system-0.9.203-{antigravity,claude,continuity,openai,opencode}.zip`, `ai-work-system-0.9.203-worker.md`, `SOURCE.json` and `SHA256SUMS`, the same layout as v0.9.202. The annotated tag identifies the source commit.
 
